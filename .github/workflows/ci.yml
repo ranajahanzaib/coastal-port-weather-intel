@@ -6,28 +6,40 @@ on:
   pull_request:
     branches: [main]
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
+permissions:
+  contents: read
 
+jobs:
+  validate:
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: pnpm/action-setup@v4
         with:
-          node-version: 20
+          version: 12.25.1
 
-      # Uncomment and adjust the steps below to match your project's setup
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
 
-      # - name: Install dependencies
-      #   run: npm ci
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: services/api/go.mod
+          cache-dependency-path: services/api/go.mod
 
-      # - name: Lint
-      #   run: npm run lint
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
 
-      # - name: Run tests
-      #   run: npm test
+      - name: Install JavaScript dependencies
+        run: pnpm install --frozen-lockfile
 
-      # - name: Build
-      #   run: npm run build
+      - name: Install Python dependencies
+        run: uv sync --locked
+
+      - name: Validate
+        run: make validate

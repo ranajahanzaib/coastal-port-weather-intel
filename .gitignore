@@ -2,6 +2,7 @@
 
 # Dependencies
 node_modules
+.pnpm-store/
 test/node_modules
 .pnp
 .pnp.js
@@ -20,6 +21,7 @@ test/tmp/**
 build
 dist
 .next
+.wrangler/
 target
 .out
 
@@ -43,11 +45,14 @@ test-timings.json
 
 # Misc
 .DS_Store
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env*
+!.env.example
+.dev.vars*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.pfx
 
 # Logs
 *.log
@@ -67,10 +72,15 @@ yarn-error.log*
 .pub-cache
 .packages
 
-# Comment following line if you'd like to commit and push google-services.json to GitHub
+# Firebase configuration files may contain credentials.
 *google-services.json
 
 # Python
 venv
+.venv
+__pycache__
+*.py[cod]
+.ruff_cache
 
 PLAN.md
+apps/web/AGENTS.md

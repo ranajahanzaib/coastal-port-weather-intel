@@ -1,19 +1,22 @@
 ---
 name: Feature request
-about: Suggest an idea for this project
-title: ''
+about: Propose a research workflow or improvement
+title: ""
 labels: enhancement
-assignees: ''
+assignees: ""
 ---
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+**Research need**
+Describe the question or task the proposed change would support.
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+**Proposed change**
+Describe the behavior or capability that would address the need.
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+**Data and interpretation requirements**
+List any required sources, temporal or spatial resolution, provenance, and limits on interpretation.
+
+**Alternatives considered**
+Describe other approaches that could address the same need.
 
 **Additional context**
-Add any other context or screenshots about the feature request here.
+Include relevant examples, references, or screenshots.

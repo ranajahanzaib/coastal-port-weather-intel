@@ -1,26 +1,28 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: ''
+about: Report a reproducible problem in HarbourScope
+title: ""
 labels: bug
-assignees: ''
+assignees: ""
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+**What happened?**
+Describe the observed behavior and what you expected instead.
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. See error
+**Steps to reproduce**
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+1. Select a workspace, location, source, or analysis setting.
+2. Describe the action that produces the problem.
+3. Include the resulting behavior or error message.
+
+**Reproduction details**
+Include the selected location, source product, field, date range, and snapshot when relevant. Do not include credentials, private data, or unredacted environment files.
 
 **Environment**
-- OS: [e.g. macOS 26.4.1, Windows 11, Ubuntu 24.04.4]
-- Version: [e.g. 1.0.0]
+
+- OS and version:
+- HarbourScope revision or release:
+- Browser and version (if relevant):
 
 **Additional context**
-Add any other context or screenshots here.
+Add relevant logs or screenshots after removing secrets and unrelated personal information.
