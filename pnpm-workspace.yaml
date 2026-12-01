@@ -1,0 +1,15 @@
+packages:
+  - apps/web
+
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - electron-to-chromium@1.5.496
+  - enhanced-resolve@5.27.1
+  - flatted@3.5.0
+  - minimatch@11.0.10
+
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: false
+  unrs-resolver: false

@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/threshold-engine", "crates/pipeline-cli"]
+resolver = "3"
