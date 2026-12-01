@@ -1,46 +1,35 @@
-## Contributing
+# Contributing to HarbourScope
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions that improve scientific integrity, data provenance, accessibility, reliability, or the research experience are welcome.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Use Node.js 22, pnpm 12.25.1, Python 3.12 or newer, uv, and Rust stable. Docker is optional unless you are working with the local TimescaleDB/PostGIS service.
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```bash
+make setup
+make process
+make dev
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+Run the available validation suite before opening a pull request:
 
-   ```bash
-   git checkout -b feature-name
-   ```
+```bash
+make validate
+```
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+The daily dataset is public and does not require a token. `make ingest-daily` downloads a source revision and keeps it in a revision-specific directory. Do not overwrite archived raw snapshots. ERA5, Copernicus Marine, and bathymetry acquisition commands are not available yet; do not add generated or synthetic environmental data as substitutes.
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+## Contribution guidelines
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
+- Keep source model, snapshot, location, units, date coverage, and data lineage explicit.
+- Preserve the distinction between daily aggregates and hourly or sub-daily observations.
+- Treat missing or unsupported values as unavailable; do not infer observations.
+- Describe threshold results as historical environmental indicators, not evidence of navigational safety or actual harbour accessibility.
+- Add or update tests for changes to analysis, parsing, API behavior, or data processing.
+- Update the relevant user or developer documentation when a command, configuration, or limitation changes.
+- Never commit populated `.env` or `.dev.vars` files, credentials, private keys, local logs, or unreviewed data exports. The tracked example environment files contain variable names and local defaults only.
 
-6. **Push Changes**: Push your changes to your fork:
+## Pull requests
 
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Use the pull request template to summarize the change, link a related issue when one exists, and list the checks that were run. Include source and license details when adding data or external assets. Explain any known limitations that affect interpretation or reproduction.
