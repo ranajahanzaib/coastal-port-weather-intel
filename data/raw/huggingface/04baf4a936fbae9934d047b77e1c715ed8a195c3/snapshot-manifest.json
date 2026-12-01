@@ -1,0 +1,271 @@
+{
+  "dataset": "tharinduperera/sl-fisheries-weather-daily",
+  "revision": "04baf4a936fbae9934d047b77e1c715ed8a195c3",
+  "license": "CC-BY-4.0",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 375,
+      "sha256": "eeab479f7615399fe8d2485cf59c6c4536562aab2b9a2d42c6319cd90447c5df",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/README.md"
+    },
+    {
+      "path": "data/marine_forecasts/year=2026/marine.parquet",
+      "size": 28192,
+      "sha256": "35ec2ab61d0d38cfced1b5b9a18b716dcf6a835453b48e0e691ac61e93064236",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_forecasts/year=2026/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2010/marine.parquet",
+      "size": 31910,
+      "sha256": "53d7a5018710816c9accdcc73170cfa279ddccca7cdeb15bb83eb5e0345db92d",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2010/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2011/marine.parquet",
+      "size": 31938,
+      "sha256": "92c9cd167a2cfb9af4682e2e7f886afc0f14ec05a869751f73be09ee0cca46a8",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2011/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2012/marine.parquet",
+      "size": 28067,
+      "sha256": "c344a636efbdfc9cd9a0bb1df8dd1f05e9bc9e6ac9f676a8491f6efd41f105fc",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2012/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2013/marine.parquet",
+      "size": 31843,
+      "sha256": "0d48e2b7ea3120977313f581f776b054a31bffb6e689b3e843a0fa1c353dafad",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2013/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2014/marine.parquet",
+      "size": 31914,
+      "sha256": "6f8981d2e7bece8b1b6a24da0c95135582582002369bf1ce8096911ad66e70fd",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2014/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2015/marine.parquet",
+      "size": 31886,
+      "sha256": "b19d598031d78a0b8c484ebc86ef6ef969507bc3aa2adb82656122b806e16390",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2015/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2016/marine.parquet",
+      "size": 27794,
+      "sha256": "60cc0e6bb5fc552e73660ec41b361ea220b5d13b98db2c83af1187e6a66a0fd5",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2016/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2017/marine.parquet",
+      "size": 31900,
+      "sha256": "7c81548b4627a2367d647ccc2c984cc34189a671e5f407365c6080ce9cce0d69",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2017/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2018/marine.parquet",
+      "size": 31939,
+      "sha256": "d3a40e7efc5d67f6e373362d8260c35bf4b3fad173ad953d314aefe698a5d30d",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2018/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2019/marine.parquet",
+      "size": 31896,
+      "sha256": "f7f056312e95c6ac37280be25902e0305dc5ec53c5aabc59a58a7898a638a048",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2019/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2020/marine.parquet",
+      "size": 27872,
+      "sha256": "d358d1ecbef0020027f080e529444de98ccf422c9ed5329bfc5909984c262241",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2020/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2021/marine.parquet",
+      "size": 31912,
+      "sha256": "b9edee0dfb9cb6318101b14e82d48021ef3e73a568d0e6cba4ef4cf82b791c2c",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2021/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2022/marine.parquet",
+      "size": 31867,
+      "sha256": "af63c8a11d9ec54e7e7acf1d514472f8cc3f79350e167023ecf2a1ccb9e83c34",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2022/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2023/marine.parquet",
+      "size": 30891,
+      "sha256": "2736b7c9994e0b052e3c00317b8d8ff5579a5efc63f3ae0fea0c2551ddbada3d",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2023/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2024/marine.parquet",
+      "size": 27922,
+      "sha256": "b6abda39b9882543c5bb408cbe811df4fbe805a3c1bd708e5b94868014ca1129",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2024/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2025/marine.parquet",
+      "size": 31901,
+      "sha256": "b00b96846ea2972b4a9e0a09fcc4d8874799214bc38ebb86985efac1d4de0735",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2025/marine.parquet"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2026/marine.parquet",
+      "size": 29346,
+      "sha256": "810381d1589feff0a93dd436c2875e11eef89da0281e80ad92b0c4d85da6a31f",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_reanalysis/year=2026/marine.parquet"
+    },
+    {
+      "path": "data/marine_recent/year=2026/marine.parquet",
+      "size": 10747,
+      "sha256": "f5a0f735a76249dde7fa1f5afaa8188d33f0bf84cf771ca3308430b27c328411",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/marine_recent/year=2026/marine.parquet"
+    },
+    {
+      "path": "data/weather_forecasts/year=2026/weather.parquet",
+      "size": 75417,
+      "sha256": "f370524c3caee412add33cff7ae35d3c8950d91aed0d11ff55716f7721c51e49",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_forecasts/year=2026/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2010/weather.parquet",
+      "size": 80927,
+      "sha256": "8dca70eec6d9e79da11b1b2bfbe63b75209959aa54f3462a28e0c1723cdab4c2",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2010/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2011/weather.parquet",
+      "size": 81943,
+      "sha256": "cf257530439e526cb47c613f92b4c12d28225a8ef6d84a4d6feb87f29b36c1d1",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2011/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2012/weather.parquet",
+      "size": 77337,
+      "sha256": "b47da3b0c016adb49ad37c96efc81f10244676799492c87b412c8f9db8cefda9",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2012/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2013/weather.parquet",
+      "size": 80687,
+      "sha256": "da5ad8ba6ba2a40f07618d775f77681a5b3c0a8cf6742c44261e5b5650f18e8c",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2013/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2014/weather.parquet",
+      "size": 82519,
+      "sha256": "dc3f0b311d734e5e27e3564bcabda18bb4eefa81aefe8032439e43fa83673e9e",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2014/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2015/weather.parquet",
+      "size": 81584,
+      "sha256": "8fa0e9eafaa6f8cdf01d53fd715a6887c84d8f2b79a785166890827bce2f71d7",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2015/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2016/weather.parquet",
+      "size": 76443,
+      "sha256": "faf632604edcb8b9e665d359b60f2bcccf103928aef9ee2c4c8881d14f7c41be",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2016/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2017/weather.parquet",
+      "size": 80543,
+      "sha256": "975a090b6f487719a6b2be618fe4866dacf1d381da3e6c417e9a6dfc661d4e5c",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2017/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2018/weather.parquet",
+      "size": 80625,
+      "sha256": "4d19dc0640dee1fac72c64bd956feef79fae55328ec4a39bd947fbc0c169cd02",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2018/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2019/weather.parquet",
+      "size": 81390,
+      "sha256": "d55b6ec589348eed43af5ea6f0a5b95d318a85536207ab820730ed860094dc36",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2019/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2020/weather.parquet",
+      "size": 75106,
+      "sha256": "1528a9e36de25a30dd1e1be0136143326258080ea716624d004e44bf3f40de21",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2020/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2021/weather.parquet",
+      "size": 81282,
+      "sha256": "446eec167f306015c5167b409f10d9c425b2e96f9feed0b639a3be58361fac75",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2021/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2022/weather.parquet",
+      "size": 81304,
+      "sha256": "51fbc1488c55631a1da9d0bc9ca385098a3568e9e449fc20f9dc3059e6075c08",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2022/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2023/weather.parquet",
+      "size": 81627,
+      "sha256": "10c0ef65672e8dd6ed2b300ad0a99d8c5f6448f09a484cb16152bcbfbd29a83c",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2023/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2024/weather.parquet",
+      "size": 78450,
+      "sha256": "ef138a0383af9960e07e2ede6925d7b8ffd1ba6378c69603d68fd395e13c7ee3",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2024/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2025/weather.parquet",
+      "size": 82731,
+      "sha256": "0d27858a9ea9774ff5f9f11af89606e5afe081e9d80ace2d4dc8e4158a819621",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2025/weather.parquet"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2026/weather.parquet",
+      "size": 76418,
+      "sha256": "dc555d5d190ac0f2b117efd99900d4b8c78cfd6f48785edd1f3886171aa5fc05",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_reanalysis/year=2026/weather.parquet"
+    },
+    {
+      "path": "data/weather_recent/year=2026/weather.parquet",
+      "size": 25306,
+      "sha256": "ff933ec064a179848015c5d54dfc236c948a356524e63384183ad62e3598e109",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/data/weather_recent/year=2026/weather.parquet"
+    },
+    {
+      "path": "metadata/budget_state.json",
+      "size": 74556,
+      "sha256": "6cea82ffde92044f1b75883783e33c194df62f595bf7eefb9dbfd91298807b78",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/metadata/budget_state.json"
+    },
+    {
+      "path": "metadata/checkpoint.json",
+      "size": 131990,
+      "sha256": "7825850c28fc8c38d7e03d797f7a97432e4d389dc2971e8d242788ce7f99f54f",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/metadata/checkpoint.json"
+    },
+    {
+      "path": "metadata/coverage.json",
+      "size": 13,
+      "sha256": "dc14f44327a2d08b8548b96c989ce4ebd215947718ed9ec26f01ba55fc24afdd",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/metadata/coverage.json"
+    },
+    {
+      "path": "metadata/manifest.json",
+      "size": 37,
+      "sha256": "242d5f8c828ad775b6af3fb8381ceaeb11647810a3127fd51bff1ccd9a30ec5a",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/metadata/manifest.json"
+    },
+    {
+      "path": "metadata/sites.csv",
+      "size": 2651,
+      "sha256": "77e3e179d76f318142a186a7ea88e9fee82914b0e08587a8b5d07b3e4ddb8180",
+      "url": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily/resolve/04baf4a936fbae9934d047b77e1c715ed8a195c3/metadata/sites.csv"
+    }
+  ]
+}

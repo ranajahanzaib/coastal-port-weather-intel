@@ -1,0 +1,52 @@
+{
+  "dataset": "tharinduperera/sl-fisheries-weather-daily",
+  "revision": "04baf4a936fbae9934d047b77e1c715ed8a195c3",
+  "license": "CC-BY-4.0",
+  "rows_after_exact_deduplication": 211360,
+  "models": {
+    "ecmwf_ifs025": {
+      "rows": 6912,
+      "first_date": "2026-10-01",
+      "last_date": "2026-12-07",
+      "snapshots": 55
+    },
+    "ecmwf_wam": {
+      "rows": 6912,
+      "first_date": "2026-10-01",
+      "last_date": "2026-12-07",
+      "snapshots": 55
+    },
+    "era5": {
+      "rows": 98768,
+      "first_date": "2010-01-01",
+      "last_date": "2026-11-25",
+      "snapshots": 1
+    },
+    "era5_ocean": {
+      "rows": 98768,
+      "first_date": "2010-01-01",
+      "last_date": "2026-11-25",
+      "snapshots": 1
+    }
+  },
+  "site_count": 16,
+  "fields": [
+    "site_id",
+    "date_local",
+    "model",
+    "snapshot_id",
+    "wave_height_max",
+    "wave_period_max",
+    "wave_direction_dominant",
+    "precipitation_sum",
+    "precipitation_hours",
+    "wind_speed_10m_max",
+    "wind_speed_10m_mean",
+    "wind_direction_10m_dominant",
+    "temperature_2m_mean",
+    "temperature_2m_max",
+    "temperature_2m_min",
+    "relative_humidity_2m_mean",
+    "pressure_msl_mean"
+  ]
+}
