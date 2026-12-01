@@ -1,0 +1,14 @@
+{
+  "profile": { "max_wave_height_m": 2.0, "max_wind_speed_m_s": 8.0 },
+  "samples": [
+    { "wave_height_m": 2.0, "wind_speed_m_s": 8.0, "duration_seconds": 3600, "expected": "meets" },
+    { "wave_height_m": 1.8, "wind_speed_m_s": 8.1, "duration_seconds": 3600, "expected": "exceeds" },
+    { "wave_height_m": 3.1, "wind_speed_m_s": null, "duration_seconds": 3600, "expected": "exceeds" },
+    { "wave_height_m": null, "wind_speed_m_s": 5.0, "duration_seconds": 3600, "expected": "unknown" }
+  ],
+  "expected_durations_seconds": { "meets": 3600, "exceeds": 7200, "unknown": 3600 },
+  "expected_determinate_compliance_percent": 33.333333333333336,
+  "expected_coverage_percent": 75.0,
+  "expected_conservative_compliance_percent": 25.0,
+  "expected_optimistic_compliance_percent": 50.0
+}
